@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942619493924",
+    "project_id": "gen-ui-flutter",
+    "storage_bucket": "gen-ui-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942619493924:android:c903e41d6e7bd0ee957ab1",
+        "android_client_info": {
+          "package_name": "com.example.genui_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpKIJdmWLCnkYepu1ySZ_mWprIcqO9jSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
